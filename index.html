@@ -10,17 +10,18 @@
     <style>
         /* =========================================================
            Opzet homepage informatiepagina bioresonantie
-           Teksten tussen [vierkante haken] zijn invulplekken.
+           LET OP: naam, adres, telefoon, e-mail, tarieven, korting, tijden en de
+           persoonlijke tekst zijn VERZONNEN VOORBEELDGEGEVENS. Vervang ze door echte gegevens.
            ========================================================= */
         :root {
-            --kleur-donker: #2d6a3e;      /* groen: hoofdkleur */
-            --kleur-groen: #4f9a62;
-            --kleur-licht: #eef7f0;       /* lichtgroene achtergrond */
+            --kleur-donker: #15803a;      /* groen: hoofdkleur */
+            --kleur-groen: #22b14c;
+            --kleur-licht: #e5f8ea;       /* lichtgroene achtergrond */
             --kleur-accent: #7a4fb0;      /* paars: accenten */
             --kleur-paars-licht: #f3edfa;
             --kleur-tekst: #1c2a20;
             --kleur-zacht: #56665b;
-            --rand: #d6e6da;
+            --rand: #c9e9d2;
             --max: 1080px;
         }
 
@@ -110,7 +111,7 @@
         .twee-kolommen p + p { margin-top: 14px; }
         .beeld {
             aspect-ratio: 4 / 3; border-radius: 16px;
-            background: linear-gradient(135deg, #d4ebda, #e6dcf3);
+            background: linear-gradient(135deg, #c4f0d0, #e6dcf3);
             display: flex; align-items: center; justify-content: center;
             color: var(--kleur-zacht); font-size: 0.9rem; text-align: center; padding: 20px;
         }
@@ -158,19 +159,19 @@
         /* Afsluitend blok */
         .afsluiter { background: var(--kleur-donker); color: #fff; text-align: center; }
         .afsluiter h2 { color: #fff; }
-        .afsluiter p { color: #d9ecdf; max-width: 560px; margin: 0 auto 28px; }
+        .afsluiter p { color: #ecfff1; max-width: 560px; margin: 0 auto 28px; }
         .afsluiter .knop { background: #fff; color: var(--kleur-donker); border-color: #fff; }
         .afsluiter .knop:hover { background: var(--kleur-accent); border-color: var(--kleur-accent); color: #fff; }
 
 
         /* ===== Afspraakbanner met agenda ===== */
         .banner {
-            background: linear-gradient(135deg, var(--kleur-donker) 0%, #3d7f50 60%, #5b4a9e 130%);
+            background: linear-gradient(135deg, var(--kleur-donker) 0%, #1a9a42 60%, #5b4a9e 130%);
             color: #fff; padding: 56px 0;
         }
         .banner .binnen { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 48px; align-items: start; }
         .banner h2 { color: #fff; font-size: clamp(1.8rem, 3.6vw, 2.5rem); margin-bottom: 12px; }
-        .banner p { color: #e2f0e6; }
+        .banner p { color: #ffffff; }
         .korting {
             display: inline-flex; align-items: center; gap: 10px;
             background: var(--kleur-accent); color: #fff;
@@ -182,7 +183,7 @@
             border-radius: 999px; padding: 3px 11px; font-size: 0.9rem;
         }
         .banner ul.voordelen { list-style: none; margin-top: 20px; }
-        .banner ul.voordelen li { padding-left: 26px; position: relative; color: #e2f0e6; }
+        .banner ul.voordelen li { padding-left: 26px; position: relative; color: #ffffff; }
         .banner ul.voordelen li + li { margin-top: 6px; }
         .banner ul.voordelen li::before { content: "✓"; position: absolute; left: 0; color: #d9c6f2; font-weight: 700; }
 
@@ -267,7 +268,7 @@
         .banner .knop.groot { margin-top: 24px; }
         .agenda { position: relative; }
         .sticker {
-            position: absolute; right: -36px; top: -44px; z-index: 3;
+            position: absolute; right: -36px; bottom: -46px; z-index: 3; pointer-events: none;
             width: 120px; height: 120px; display: flex; flex-direction: column;
             align-items: center; justify-content: center; text-align: center; line-height: 1;
             background: var(--kleur-accent); color: #fff; font-weight: 800;
@@ -277,10 +278,10 @@
         .sticker small { font-size: 0.68rem; text-transform: uppercase; margin-top: 4px; letter-spacing: 0.04em; }
         .hero h1 .paars { color: var(--kleur-accent); display: block; }
         @media (max-width: 860px) {
-            .sticker { width: 92px; height: 92px; right: -8px; top: -40px; }
+            .sticker { width: 92px; height: 92px; right: -8px; bottom: -40px; }
             .sticker b { font-size: 1.45rem; }
             .sticker small { font-size: 0.56rem; }
-            .banner { padding-top: 48px; }
+            .banner { padding-bottom: 64px; }
         }
     </style>
 </head>
@@ -288,7 +289,7 @@
 
 <header>
     <div class="binnen">
-        <a class="logo" href="#">[Naam praktijk] <span>· bioresonantie</span></a>
+        <a class="logo" href="#">Praktijk Voorbeeld <span>· bioresonantie</span></a>
         <div class="kop-rechts">
         <nav aria-label="Hoofdmenu">
             <ul>
@@ -313,9 +314,9 @@
     <section id="afspraak" class="banner" aria-labelledby="afspraak-titel">
         <div class="binnen">
             <div>
-                <div class="korting"><strong>[15]% korting</strong> Introductiekorting</div>
+                <div class="korting"><strong>15% korting</strong> Introductiekorting</div>
                 <h2 id="afspraak-titel">Maak hier je afspraak</h2>
-                <p>Kies een dag en tijd die jou uitkomt. Maak je voor het eerst een afspraak? Dan krijg je <strong>[15]% introductiekorting</strong> op je eerste sessie.</p>
+                <p>Kies een dag en tijd die jou uitkomt. Maak je voor het eerst een afspraak? Dan krijg je <strong>15% introductiekorting</strong> op je eerste sessie.</p>
                 <ul class="voordelen">
                     <li>Eerste sessie met introductiekorting</li>
                     <li>Inclusief kennismakingsgesprek</li>
@@ -324,7 +325,7 @@
             </div>
 
             <div class="agenda">
-                <div class="sticker" aria-hidden="true"><b>-[15]%</b><small>Intro&shy;korting</small></div>
+                <div class="sticker" aria-hidden="true"><b>-15%</b><small>Intro&shy;korting</small></div>
                 <div class="agenda-kop">
                     <button type="button" class="pijl" id="vorige-maand" aria-label="Vorige maand">‹</button>
                     <h3 id="maand-titel" aria-live="polite"></h3>
@@ -373,9 +374,9 @@
                 <h2>Wat is bioresonantie?</h2>
                 <p>Bioresonantie is een complementaire, alternatieve methode. Het vertrekpunt is de gedachte dat alles in en om ons heen een eigen trilling of frequentie heeft, en dat een mens in balans is wanneer die trillingen met elkaar in harmonie zijn.</p>
                 <p>Bij een sessie wordt gewerkt met een speciaal apparaat en elektroden die je vasthoudt of die op de huid worden gelegd. De beoefenaar gebruikt het apparaat om, vanuit deze zienswijze, met die trillingen te werken.</p>
-                <p>[Ruimte voor een korte, persoonlijke toelichting: hoe kijk jij als beoefenaar naar bioresonantie en waarom werk je ermee?]</p>
+                <p>Ik werk graag met mensen die nieuwsgierig zijn naar een andere benadering. In mijn praktijk neem ik de tijd voor je: een sessie begint altijd met een rustig gesprek, en jij bepaalt wat je wel en niet wilt. Zo kun je in je eigen tempo ontdekken of bioresonantie bij je past.</p>
             </div>
-            <div class="beeld" role="img" aria-label="Plek voor een foto van de praktijkruimte">[Foto: praktijkruimte]</div>
+            <div class="beeld" role="img" aria-label="Plek voor een foto van de praktijkruimte">Foto van de praktijkruimte</div>
         </div>
     </section>
 
@@ -383,7 +384,7 @@
     <section id="sessie" class="tint">
         <div class="binnen">
             <h2>Hoe verloopt een sessie?</h2>
-            <p class="lead">Een sessie duurt ongeveer [60] minuten. Je zit of ligt ontspannen en houdt je kleren aan. Zo ziet het er in grote lijnen uit:</p>
+            <p class="lead">Een sessie duurt ongeveer 60 minuten. Je zit of ligt ontspannen en houdt je kleren aan. Zo ziet het er in grote lijnen uit:</p>
             <div class="kaarten">
                 <div class="kaart">
                     <div class="nummer">1</div>
@@ -448,11 +449,11 @@
             </details>
             <details>
                 <summary>Wordt bioresonantie vergoed door mijn zorgverzekering?</summary>
-                <p>Dat verschilt per verzekeraar en per aanvullende verzekering. Kijk in je polisvoorwaarden of vraag het na bij je verzekeraar. [Vermeld hier eventueel bij welke beroepsvereniging je bent aangesloten.]</p>
+                <p>Dat verschilt per verzekeraar en per aanvullende verzekering. Kijk in je polisvoorwaarden of vraag het na bij je verzekeraar.</p>
             </details>
             <details>
                 <summary>Wat kost een sessie?</summary>
-                <p>[Tarief en duur invullen, bijvoorbeeld: een eerste sessie van 75 minuten kost € …, een vervolgsessie van 60 minuten kost € ….] Op je eerste sessie krijg je [15]% introductiekorting.</p>
+                <p>Een eerste sessie van 75 minuten, inclusief kennismakingsgesprek, kost € 75. Een vervolgsessie van 60 minuten kost € 60. Op je eerste sessie krijg je 15% introductiekorting: je betaalt dan € 63,75.</p>
             </details>
             <details>
                 <summary>Kan ik ook eerst een vraag stellen?</summary>
@@ -465,8 +466,8 @@
     <section id="contact" class="afsluiter">
         <div class="binnen">
             <h2>Maak een afspraak</h2>
-            <p>Wil je een sessie inplannen of eerst kennismaken? Kies een moment in de agenda bovenaan de pagina, met [15]% introductiekorting op je eerste sessie. Liever eerst een vraag stellen? Mail naar <a href="mailto:[e-mailadres]" style="color:#fff">[e-mailadres]</a>.</p>
-            <a class="knop groot afspraak" href="#afspraak">Maak een afspraak met [15]% korting</a>
+            <p>Wil je een sessie inplannen of eerst kennismaken? Kies een moment in de agenda bovenaan de pagina, met 15% introductiekorting op je eerste sessie. Liever eerst een vraag stellen? Mail naar <a href="mailto:info@example.com" style="color:#fff">info@example.com</a>.</p>
+            <a class="knop groot afspraak" href="#afspraak">Maak een afspraak met 15% korting</a>
         </div>
     </section>
 
@@ -475,7 +476,7 @@
 
 <footer>
     <div class="binnen">
-        <span>© 2026 [Naam praktijk] · [Adres] · [Telefoonnummer]</span>
+        <span>© 2026 Praktijk Voorbeeld · Voorbeeldstraat 1, 1234 AB Plaatsnaam · 012 345 67 89</span>
         <span><a href="#">Privacybeleid</a> · <a href="#">Algemene voorwaarden</a></span>
     </div>
 </footer>
@@ -484,7 +485,7 @@
 <script>
 /* Agenda voor de afspraakbanner. Pas hieronder de beschikbaarheid aan. */
 (function () {
-    const PRAKTIJK_EMAIL = '[e-mailadres]';
+    const PRAKTIJK_EMAIL = 'info@example.com';
     const WERKDAGEN = [1, 2, 3, 4, 6];            // 0 = zondag, 1 = maandag ... 6 = zaterdag
     const TIJDEN = ['09:00', '10:30', '13:00', '14:30', '16:00', '19:00'];
     const MAANDEN_VOORUIT = 3;                    // hoe ver vooruit je kunt boeken
