@@ -71,7 +71,7 @@
             position: relative; overflow: hidden;
         }
         .hero::after {
-            /* Rustige golflijnen als sfeerbeeld (vervangen door eigen foto mag ook) */
+            /* Golflijnen als sfeerbeeld (vervangen door eigen foto mag ook) */
             content: ""; position: absolute; right: -120px; top: 50%;
             width: 520px; height: 520px; transform: translateY(-50%);
             border-radius: 50%;
@@ -257,6 +257,31 @@
             section { padding: 56px 0; }
             .knop.licht { margin: 12px 0 0; }
         }
+
+
+        /* ===== Duidelijke afspraakknoppen en kortingssticker (zonder animaties) ===== */
+        .knop.afspraak { background: var(--kleur-accent); border-color: var(--kleur-accent); color: #fff; }
+        .knop.afspraak:hover { background: #643d96; border-color: #643d96; }
+        .knop.groot { font-size: 1.15rem; padding: 16px 34px; }
+        .banner h2 { font-size: clamp(2.2rem, 5vw, 3.2rem); }
+        .banner .knop.groot { margin-top: 24px; }
+        .agenda { position: relative; }
+        .sticker {
+            position: absolute; right: -36px; top: -44px; z-index: 3;
+            width: 120px; height: 120px; display: flex; flex-direction: column;
+            align-items: center; justify-content: center; text-align: center; line-height: 1;
+            background: var(--kleur-accent); color: #fff; font-weight: 800;
+            clip-path: polygon(50% 0%, 61% 12%, 76% 5%, 79% 21%, 95% 24%, 89% 39%, 100% 50%, 89% 61%, 95% 76%, 79% 79%, 76% 95%, 61% 88%, 50% 100%, 39% 88%, 24% 95%, 21% 79%, 5% 76%, 11% 61%, 0% 50%, 11% 39%, 5% 24%, 21% 21%, 24% 5%, 39% 12%);
+        }
+        .sticker b { font-size: 1.9rem; }
+        .sticker small { font-size: 0.68rem; text-transform: uppercase; margin-top: 4px; letter-spacing: 0.04em; }
+        .hero h1 .paars { color: var(--kleur-accent); display: block; }
+        @media (max-width: 860px) {
+            .sticker { width: 92px; height: 92px; right: -8px; top: -40px; }
+            .sticker b { font-size: 1.45rem; }
+            .sticker small { font-size: 0.56rem; }
+            .banner { padding-top: 48px; }
+        }
     </style>
 </head>
 <body>
@@ -272,10 +297,11 @@
                 <li><a href="#vragen">Vragen</a></li>
             </ul>
         </nav>
-        <a class="knop klein" href="#afspraak">Maak een afspraak</a>
+        <a class="knop klein afspraak" href="#afspraak">Maak een afspraak</a>
         </div>
     </div>
 </header>
+
 
 <main>
 
@@ -289,7 +315,7 @@
             <div>
                 <div class="korting"><strong>[15]% korting</strong> Introductiekorting</div>
                 <h2 id="afspraak-titel">Maak hier je afspraak</h2>
-                <p>Kies een dag en tijd die jou uitkomt. Maak je voor het eerst een afspraak? Dan krijg je [15]% introductiekorting op je eerste sessie.</p>
+                <p>Kies een dag en tijd die jou uitkomt. Maak je voor het eerst een afspraak? Dan krijg je <strong>[15]% introductiekorting</strong> op je eerste sessie.</p>
                 <ul class="voordelen">
                     <li>Eerste sessie met introductiekorting</li>
                     <li>Inclusief kennismakingsgesprek</li>
@@ -298,6 +324,7 @@
             </div>
 
             <div class="agenda">
+                <div class="sticker" aria-hidden="true"><b>-[15]%</b><small>Intro&shy;korting</small></div>
                 <div class="agenda-kop">
                     <button type="button" class="pijl" id="vorige-maand" aria-label="Vorige maand">‹</button>
                     <h3 id="maand-titel" aria-live="polite"></h3>
@@ -327,14 +354,15 @@
         </div>
     </section>
 
+
+
     <!-- 1. Openingsblok -->
     <div class="hero">
         <div class="binnen">
-            <p class="label">Informatie over bioresonantie</p>
-            <h1>Rustig en helder uitgelegd: wat bioresonantie is</h1>
-            <p class="intro">Benieuwd naar bioresonantie? Op deze pagina lees je waar het om draait, hoe een sessie verloopt en wat je kunt verwachten. Zodat je zelf kunt bepalen of het iets voor jou is.</p>
-            <a class="knop" href="#afspraak">Maak een afspraak</a>
-            <a class="knop licht" href="#wat-is-het">Lees eerst meer</a>
+            <h1>Bioresonantie <span class="paars">Ervaar het zelf</span></h1>
+            <p class="intro">Benieuwd naar bioresonantie? Hieronder lees je wat het is en hoe een sessie verloopt. Of maak meteen een afspraak.</p>
+            <a class="knop groot afspraak" href="#afspraak">Maak een afspraak</a>
+            <a class="knop licht" href="#wat-is-het">Eerst meer lezen</a>
         </div>
     </div>
 
@@ -347,7 +375,7 @@
                 <p>Bij een sessie wordt gewerkt met een speciaal apparaat en elektroden die je vasthoudt of die op de huid worden gelegd. De beoefenaar gebruikt het apparaat om, vanuit deze zienswijze, met die trillingen te werken.</p>
                 <p>[Ruimte voor een korte, persoonlijke toelichting: hoe kijk jij als beoefenaar naar bioresonantie en waarom werk je ermee?]</p>
             </div>
-            <div class="beeld" role="img" aria-label="Plek voor een foto van de praktijkruimte">[Foto: rustige praktijkruimte]</div>
+            <div class="beeld" role="img" aria-label="Plek voor een foto van de praktijkruimte">[Foto: praktijkruimte]</div>
         </div>
     </section>
 
@@ -438,11 +466,12 @@
         <div class="binnen">
             <h2>Maak een afspraak</h2>
             <p>Wil je een sessie inplannen of eerst kennismaken? Kies een moment in de agenda bovenaan de pagina, met [15]% introductiekorting op je eerste sessie. Liever eerst een vraag stellen? Mail naar <a href="mailto:[e-mailadres]" style="color:#fff">[e-mailadres]</a>.</p>
-            <a class="knop" href="#afspraak">Naar de agenda</a>
+            <a class="knop groot afspraak" href="#afspraak">Maak een afspraak met [15]% korting</a>
         </div>
     </section>
 
 </main>
+
 
 <footer>
     <div class="binnen">
